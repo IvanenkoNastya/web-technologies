@@ -126,7 +126,7 @@ function workWithStudentsArray() {
         {
             name: "Petro",
             age: 20,
-            [thirdKey]: 2,
+            [thirdKey]: 3,
         },
         {
             name: "Den",
@@ -151,6 +151,20 @@ function workWithStudentsArray() {
     students.push(newStudent);
     // sort by age (reversed)
     students.sort((a, b) => b.age - a.age);
+    // find 3-d year student
+    let thirdYearStudent = students.find((obj) => {
+        if (obj[thirdKey] === 3) {
+            return true;
+        } else {
+            return false;
+        }
+    });
+    if (!!thirdYearStudent) {
+        printMessage("3-d year student:");
+        printObject(thirdYearStudent);
+    } else {
+        printMessage("Couldn't find any 3-d year student.");
+    }
     // print them
     printObjectArray(students);
 }
@@ -260,7 +274,6 @@ function libraryManagement() {
         };
     }
 }
-
 
 // task 7
 function WorkWithStudent() {
