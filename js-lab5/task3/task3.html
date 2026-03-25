@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 3 (clock)</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="section-wrapper">
+    <div class="wrapper">
+        <div class="block">
+            <p class="block-header">Clock</p>
+            <table class="clock">
+                <thead>
+                    <tr>
+                        <th colspan="2">hours</th>
+                        <th colspan="2">minutes</th>
+                        <th>seconds</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="clock-row">
+                        <td class="clock-number clock-hours">00</td>
+                        <td>:</td>
+                        <td class="clock-number clock-minutes">00</td>
+                        <td>:</td>
+                        <td class="clock-number clock-seconds">00</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="clock"></div>
+        </div>
+        <div class="block">
+            <p class="block-header">Timer</p>
+            <p class="timer-stopped">The target moment in time is reached</p>
+            <dl class="timer">
+                <div class="timer-years">
+                    <dt >Years:</dt>
+                    <dd class="timer-years-value"></dd>
+                </div>
+                <div class="timer-months">
+                    <dt>Months:</dt>
+                    <dd class="timer-months-value"></dd>
+                </div>
+                <div class="timer-days">
+                    <dt>Days:</dt>
+                    <dd class="timer-days-value"></dd>
+                </div>
+                <div class="timer-hours">
+                    <dt>Hours:</dt>
+                    <dd class="timer-hours-value"></dd>
+                </div>
+                <div class="timer-minutes">
+                    <dt>Minutes:</dt>
+                    <dd class="timer-minutes-value"></dd>
+                </div>
+                <div class="timer-seconds">
+                    <dt>Seconds:</dt>
+                    <dd class="timer-seconds-value"></dd>
+                </div>
+            </dl>
+            <!--<label for="timerInput">Set timer:</label>-->
+            <form>
+                <input class="set-timer-input" type="datetime-local">
+                <button onclick="setTimer()" class="set-timer-btn" type="button">Set timer</button>
+            </form>
+        </div>
+        <div class="block">
+            <p class="block-header">Your next birthday</p>
+            <form>
+                <fieldset>
+                    <legend>Choose a date</legend>
+                    <input class="calendar-input" type="date">
+                    <button onclick="calculateTimeToDate()" class="calendar-btn" type="button">
+                        Calculate time left
+                    </button>
+                </fieldset>
+                <fieldset>
+                    <legend>The Answer</legend>
+                    <label class="calendar-answer"></label>
+                </fieldset>
+            </form>
+
+
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>
