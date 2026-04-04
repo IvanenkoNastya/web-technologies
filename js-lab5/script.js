@@ -1,6 +1,9 @@
 'use strict'
 
 // general
+
+document.body.style.margin = '20px';
+
 function printMessage(message) {
     console.log(message);
 }
@@ -25,15 +28,20 @@ function printObject(obj) {
     }
 }*/
 
+// test
 
-// task 1
-
-
-// task 2
-
-
-// task 3
-
-
-// task 4
+/*
+let timerId = setInterval(() => alert('tick'), 2000);
+setTimeout(() => { clearInterval(timerId); alert('stop'); }, 5000);
+*/
+/*
+let timerId = setTimeout(function tick() {
+    alert('tick');
+    timerId = setTimeout(tick, 2000);
+}, 2000);
+*/
+/*
+document.body.style.display = "none";
+setTimeout(() => document.body.style.display = "", 1000);
+*/
 
