@@ -16,11 +16,19 @@ let lampBulb = {
     isSmooth: true,
 }
 
-let lampEnergySaving = {
+const lampEnergySaving = {
     on: "url('../assets/task1/energy-saving-on.png')",
     off: "url('../assets/task1/energy-saving-off.png')",
     isSmooth: true,
 }
+
+const obj = {...lampEnergySaving}
+
+console.log(obj.on)
+
+lampEnergySaving.on = '';
+
+console.log(obj.on)
 
 let lampLed = {
     on: "url('../assets/task1/led-on.png')",
@@ -34,7 +42,7 @@ lampTypes.set(1, lampBulb);
 lampTypes.set(2, lampEnergySaving);
 lampTypes.set(3, lampLed);
 
-let lamp = document.getElementsByClassName("lamp")[0];
+const lamp = document.getElementsByClassName("lamp")[0];// js-lamp
 let menu = document.getElementsByClassName("menu")[0];
 let menuElems = document.getElementsByClassName("menu-elem");
 let buttonToggle = document.getElementsByClassName("toggle-btn")[0];
